@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "id": "aimed_basic",
+  "name": "Aimed Shots",
+  "loop": false,
+  "emitters": [
+    {
+      "id": "emitter-a",
+      "type": "aimed",
+      "startTick": 16,
+      "duration": 1,
+      "interval": 24,
+      "count": 3,
+      "angle": 0.0,
+      "spread": 16.0,
+      "speed": 2.6,
+      "speedJitter": 0.15,
+      "angleJitter": 0.0,
+      "accel": 0.0,
+      "maxSpeed": 0.0,
+      "angularVelocity": 0.0,
+      "aim": "player",
+      "spinPerWave": 0.0,
+      "origin": [0.0, 0.0],
+      "bullet": {
+        "sprite": "bullet_orb_blue",
+        "color": [0.75, 0.9, 1.0, 1.0],
+        "size": 12.0,
+        "hitbox": 2.6,
+        "grazeRadius": 10.0,
+        "lifetime": 420
+      }
+    }
+  ]
+}

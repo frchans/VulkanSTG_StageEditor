@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "id": "boss_intro",
+  "lines": [
+    { "speaker": "Reimu", "portrait": "portrait_reimu", "side": "left",
+      "text": "So the mist pours from this mansion. You must be the one behind it.",
+      "duration": 180 },
+    { "speaker": "Remilia", "portrait": "portrait_remilia", "side": "right",
+      "text": "A human, at my gate? How delightfully rude. The night belongs to me, shrine maiden.",
+      "duration": 200 },
+    { "speaker": "Reimu", "portrait": "portrait_reimu", "side": "left",
+      "text": "Then I will take it back - starting with your spell cards!",
+      "duration": 180 },
+    { "speaker": "Remilia", "portrait": "portrait_remilia", "side": "right",
+      "text": "Show me your resolve. Try not to break too quickly.",
+      "duration": 180 }
+  ]
+}

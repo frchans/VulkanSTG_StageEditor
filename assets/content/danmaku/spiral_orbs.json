@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "id": "spiral_orbs",
+  "name": "Scarlet Spiral",
+  "loop": true,
+  "emitters": [
+    {
+      "id": "spiral-outer",
+      "type": "ring",
+      "startTick": 0,
+      "duration": 700,
+      "interval": 7,
+      "count": 14,
+      "angle": 0.0,
+      "spread": 360.0,
+      "speed": 2.1,
+      "speedJitter": 0.12,
+      "angleJitter": 0.0,
+      "accel": 0.004,
+      "maxSpeed": 3.4,
+      "angularVelocity": 0.30,
+      "aim": "none",
+      "spinPerWave": 7.0,
+      "origin": [0.0, 0.0],
+      "bullet": {
+        "sprite": "bullet_orb_red",
+        "color": [1.0, 0.5, 0.5, 1.0],
+        "size": 12.0,
+        "hitbox": 2.6,
+        "grazeRadius": 10.0,
+        "lifetime": 480
+      }
+    },
+    {
+      "id": "spiral-inner",
+      "type": "ring",
+      "startTick": 35,
+      "duration": 700,
+      "interval": 14,
+      "count": 8,
+      "angle": 22.5,
+      "spread": 360.0,
+      "speed": 1.7,
+      "speedJitter": 0.0,
+      "angleJitter": 0.0,
+      "accel": 0.0,
+      "maxSpeed": 0.0,
+      "angularVelocity": -0.5,
+      "aim": "none",
+      "spinPerWave": -9.0,
+      "origin": [0.0, 0.0],
+      "bullet": {
+        "sprite": "bullet_orb_purple",
+        "color": [0.85, 0.6, 1.0, 1.0],
+        "size": 11.0,
+        "hitbox": 2.5,
+        "grazeRadius": 10.0,
+        "lifetime": 480
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "formatVersion": 1,
+  "id": "stage1",
+  "name": "Scarlet Forest",
+  "background": "bg_forest",
+  "music": "scarlet_night",
+  "length": 5400,
+  "playerSpawn": [480, 640],
+  "events": [
+    { "tick": 0, "type": "dialogue", "dialogue": "stage1_intro" },
+
+    { "tick": 240, "type": "wave",
+      "wave": {
+        "sprite": "enemy_fairy",
+        "pattern": "fairy_fan",
+        "count": 5,
+        "spawnInterval": 26,
+        "hp": 30,
+        "path": "left_to_right",
+        "start": [80, 150],
+        "speed": 1.6,
+        "dropItem": "point"
+      }
+    },
+    { "tick": 720, "type": "wave",
+      "wave": {
+        "sprite": "enemy_fairy",
+        "pattern": "aimed_basic",
+        "count": 5,
+        "spawnInterval": 22,
+        "hp": 34,
+        "path": "right_to_left",
+        "start": [880, 180],
+        "speed": 1.7,
+        "dropItem": "point"
+      }
+    },
+    { "tick": 1200, "type": "wave",
+      "wave": {
+        "sprite": "enemy_fairy",
+        "pattern": "fairy_fan",
+        "count": 6,
+        "spawnInterval": 18,
+        "hp": 38,
+        "path": "top_center",
+        "start": [480, 56],
+        "speed": 1.5,
+        "dropItem": "power"
+      }
+    },
+    { "tick": 1680, "type": "wave",
+      "wave": {
+        "sprite": "enemy_fairy",
+        "pattern": "aimed_basic",
+        "count": 7,
+        "spawnInterval": 20,
+        "hp": 42,
+        "path": "sine_left",
+        "start": [120, 140],
+        "speed": 1.8,
+        "dropItem": "power"
+      }
+    },
+    { "tick": 2100, "type": "wave",
+      "wave": {
+        "sprite": "enemy_fairy",
+        "pattern": "spiral_orbs",
+        "count": 1,
+        "spawnInterval": 1,
+        "hp": 420,
+        "path": "top_center",
+        "start": [480, 120],
+        "speed": 0.8,
+        "dropItem": "bomb"
+      }
+    },
+    { "tick": 2500, "type": "wave",
+      "wave": {
+        "sprite": "enemy_fairy",
+        "pattern": "aimed_basic",
+        "count": 6,
+        "spawnInterval": 15,
+        "hp": 40,
+        "path": "left_to_right",
+        "start": [100, 210],
+        "speed": 1.9,
+        "dropItem": "point"
+      }
+    },
+
+    { "tick": 3000, "type": "boss",
+      "boss": {
+        "sprite": "boss_remilia",
+        "name": "Remilia Scarlet",
+        "hp": 3400,
+        "dialogue": "boss_intro",
+        "enter": [480, 170],
+        "phases": [
+          { "hp": 900, "pattern": "spiral_orbs", "duration": 1200 },
+          { "hp": 1100, "pattern": "arrow_storm", "duration": 1500 },
+          { "hp": 1400, "pattern": "arrow_storm", "duration": 1800 }
+        ]
+      }
+    },
+
+    { "tick": 5200, "type": "clear" }
+  ]
+}

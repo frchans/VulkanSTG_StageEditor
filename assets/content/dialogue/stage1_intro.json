@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "id": "stage1_intro",
+  "lines": [
+    { "speaker": "Reimu", "portrait": "portrait_reimu", "side": "left",
+      "text": "The forest reeks of gunpowder... and a scarlet mist is rolling through the trees.",
+      "duration": 190 },
+    { "speaker": "Reimu", "portrait": "portrait_reimu", "side": "left",
+      "text": "Someone is playing with the night again. Time to remind them who polices Gensokyo.",
+      "duration": 190 }
+  ]
+}

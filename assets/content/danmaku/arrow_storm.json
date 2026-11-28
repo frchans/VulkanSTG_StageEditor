@@ -1,0 +1,62 @@
+{
+  "formatVersion": 1,
+  "id": "arrow_storm",
+  "name": "Gungnir Storm",
+  "loop": true,
+  "emitters": [
+    {
+      "id": "arrows",
+      "type": "fan",
+      "startTick": 0,
+      "duration": 900,
+      "interval": 24,
+      "count": 7,
+      "angle": 0.0,
+      "spread": 42.0,
+      "speed": 3.6,
+      "speedJitter": 0.2,
+      "angleJitter": 1.5,
+      "accel": 0.0,
+      "maxSpeed": 0.0,
+      "angularVelocity": 0.0,
+      "aim": "player",
+      "spinPerWave": 0.0,
+      "origin": [0.0, 0.0],
+      "bullet": {
+        "sprite": "bullet_arrow_purple",
+        "color": [0.9, 0.7, 1.0, 1.0],
+        "size": 18.0,
+        "hitbox": 2.4,
+        "grazeRadius": 12.0,
+        "lifetime": 550
+      }
+    },
+    {
+      "id": "ambient",
+      "type": "ring",
+      "startTick": 20,
+      "duration": 900,
+      "interval": 90,
+      "count": 22,
+      "angle": 0.0,
+      "spread": 360.0,
+      "speed": 1.4,
+      "speedJitter": 0.1,
+      "angleJitter": 0.0,
+      "accel": 0.005,
+      "maxSpeed": 2.8,
+      "angularVelocity": 0.12,
+      "aim": "none",
+      "spinPerWave": 10.0,
+      "origin": [0.0, 0.0],
+      "bullet": {
+        "sprite": "bullet_orb_blue",
+        "color": [0.65, 0.85, 1.0, 1.0],
+        "size": 10.0,
+        "hitbox": 2.4,
+        "grazeRadius": 10.0,
+        "lifetime": 480
+      }
+    }
+  ]
+}

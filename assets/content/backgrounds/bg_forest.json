@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "id": "bg_forest",
+  "name": "Scarlet Forest",
+  "topColor": [0.03, 0.02, 0.08, 1.0],
+  "bottomColor": [0.1, 0.04, 0.16, 1.0],
+  "stars": { "count": 90, "speed": 18.0, "color": [1.0, 0.9, 0.8, 0.7] },
+  "layers": [
+    { "texture": "bg_trees", "scroll": [0.0, 0.15], "repeat": true,
+      "alpha": 0.9, "tint": [0.72, 0.58, 0.98, 1.0] },
+    { "texture": "bg_fog", "scroll": [0.0, 0.35], "repeat": true,
+      "alpha": 0.3, "tint": [0.62, 0.56, 0.98, 1.0] }
+  ]
+}

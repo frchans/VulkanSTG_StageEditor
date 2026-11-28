@@ -1,0 +1,26 @@
+# Build trees
+build/
+build-*/
+out/
+install/
+_vstg_engine/
+
+# CMake / IDE
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# macOS
+.DS_Store
+
+# Runtime artifacts
+imgui.ini
+stage_editor_screenshot.png
+
+# Local run logs
+*.log

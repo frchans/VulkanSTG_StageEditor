@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "id": "vstg_stage_editor_demo",
+  "title": "Scarlet Twilight - Stage Editor Demo",
+  "logicalWidth": 960,
+  "logicalHeight": 720,
+  "tickRate": 60,
+  "characters": ["reimu"],
+  "stages": ["stage1"]
+}

@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "id": "reimu",
+  "name": "Reimu",
+  "sprite": "player_reimu",
+  "focusSprite": "player_reimu_focus",
+  "speed": 4.2,
+  "focusSpeed": 2.2,
+  "hitbox": 3.0,
+  "lives": 3,
+  "bombs": 3,
+  "shot": {
+    "sprite": "bullet_player",
+    "damage": 1.2,
+    "cooldown": 4,
+    "streams": 2,
+    "spread": 6.0,
+    "speed": 14.0,
+    "color": [1.0, 0.82, 0.88, 1.0]
+  },
+  "bomb": { "duration": 180, "radius": 280.0 }
+}
